@@ -180,7 +180,7 @@ final class CLIInstaller: ObservableObject {
             .replacingOccurrences(of: "\\", with: "\\\\")
             .replacingOccurrences(of: "\"", with: "\\\"")
         let source = "do shell script \"\(escaped)\" with prompt "
-            + "\"Pangolin wants to install the Pangolin CLI.\" with administrator privileges"
+            + "\"Drivetek Connect wants to install the Pangolin CLI.\" with administrator privileges"
         guard let script = NSAppleScript(source: source) else {
             throw CLIInstallError.message("Couldn't prepare the install command.")
         }
